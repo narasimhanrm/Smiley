@@ -1,0 +1,19 @@
+body {
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: #0f172a;
+}
+
+h2 {
+    color: dodgerblue;
+}
+
+canvas {
+    background: white;
+    border: 3px solid dodgerblue;
+    border-radius: 10px;
+}
